@@ -38,14 +38,14 @@
 
 | 文件 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `ClassicChangjeiQuick-v1.0.0.exe` | `6.59 MB` | [VirusTotal](https://www.virustotal.com/gui/file/e68f96668c5f7f37632bab73b410a56138d250de789a62f9df6d74ca9f8c14fe) |
+| `ClassicChangjeiQuick-v1.0.1.exe` | `6.71 MB` | [VirusTotal](https://www.virustotal.com/gui/file/8eaeda8c8fdb441e34228b7873c99bbe9dd6f074630b0e81977682335e0755ee) |
 
 <details><summary><strong>SHA-256 哈希值与验证指令</strong></summary>
 
-`e68f96668c5f7f37632bab73b410a56138d250de789a62f9df6d74ca9f8c14fe`
+`8eaeda8c8fdb441e34228b7873c99bbe9dd6f074630b0e81977682335e0755ee`
 
 ```powershell
-certutil -hashfile ClassicChangjeiQuick-v1.0.0.exe SHA256
+certutil -hashfile ClassicChangjeiQuick-v1.0.1.exe SHA256
 ```
 
 </details>
