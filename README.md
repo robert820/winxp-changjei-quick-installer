@@ -56,8 +56,10 @@ certutil -hashfile ClassicChangjeiQuick-v1.0.1.exe SHA256
 
 | 作業系統 | 支援狀態 | 說明 |
 | --- | --- | --- |
-| Windows 11 / 10 (64-bit) | 完整支援 | 建議使用最新版本 |
-| Windows 10 (32-bit) / Win7 SP1 | 完整支援 | 免安裝單一執行檔 |
+| Windows 11 / 10 (64-bit) | 完整支援 | 建議使用最新版本；免安裝單一執行檔 |
+| Windows 10 (32-bit) | 完整支援 | 已實測安裝、解除與關閉驗證 |
+| Windows 8.1 / 8 | 完整支援 | Win8（x86/x64）與 Win8.1 x64（v1.0.1）已實測安裝、解除與關閉（結束碼 0） |
+| Windows 7 SP1 | 完整支援 | 已實測安裝、解除；v1.0.1 已修正關閉異常（Win7 x86 實測結束碼 0） |
 
 ## 常見問題
 
